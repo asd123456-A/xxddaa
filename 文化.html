@@ -1,0 +1,287 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>文化</title>
+<style>
+*{
+margin:0;
+padding:0;
+}
+.nav{
+height:40px;
+background:#33FF33;
+display:flex;
+justify-content:space-around;
+}
+.wz{
+float:left;
+width:100px;
+line-height:40px;
+text-align:center;
+font-size:24px;
+}
+.wz:hover{
+background-color:#CC0000;
+transition:0.4s;
+}
+.wz a{
+color:#FFFFFF;
+text-decoration:none;
+}
+.lbt{
+	width:100%;
+	height:600px;
+}
+.syz{
+width:40px;
+height:600px;
+color:#FFFFFF;
+background-color:#999999;
+border:0;
+text-align:center;
+font-size:24px;
+opacity:0.4;
+}
+.syz:hover{
+opacity:1;
+}
+.xyz{
+width:40px;
+height:600px;
+color:#FFFFFF;
+background-color:#999999;
+border:0;
+text-align:center;
+font-size:24px;
+opacity:0.4;
+}
+.xyz:hover{
+opacity:1;
+}
+
+
+#apDiv1 {
+	position:absolute;
+	left:0;
+	top:40px;
+	width:29px;
+	height:394px;
+	z-index:1;
+}
+#apDiv2 {
+	position:absolute;
+	right:0;
+	top:40px;
+	width:35px;
+	height:396px;
+	z-index:2;
+}
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+    
+    .card-row {
+      display: flex;
+      gap: 16px;
+      align-items: stretch;
+    }
+    .card {
+      flex: 1;
+      text-align: center;
+	  box-shadow: 0 2px 4px;
+    }
+    .card-img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .card h3 {
+      margin: 12px 0;
+      font-size: 18px;
+    }
+    .card-text {
+      font-size: 13px;
+      color: #555;
+      line-height: 1.6;
+      padding: 0 6px;
+    }
+    .tag-group {
+      margin-top: 10px;
+    }
+    .tag {
+      display: inline-block;
+      background-color: #33FF33;
+      color: white;
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin: 2px;
+    }
+    /* 棕底段落区 */
+    .brown-block {
+     background-color: #33FF33;
+      color: #fff;
+      padding: 36px 24px;
+      margin: 40px 0;
+    }
+    .brown-block h2 {
+      text-align: center;
+      margin-bottom: 16px;
+      font-size: 22px;
+    }
+    .brown-block p {
+      line-height: 1.8;
+      font-size: 14px;
+    }
+    /* 文化遗产板块 */
+    .heritage-wrap {
+      display: flex;
+      gap: 24px;
+    }
+    .img-grid {
+      width: 48%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .grid-img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    .text-area {
+      width: 52%;
+    }
+    .text-area h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+    .text-area h4 {
+      margin-top: 14px;
+      margin-bottom: 6px;
+      font-size: 16px;
+    }
+    .text-area p {
+      font-size: 14px;
+      color: #444;
+      line-height: 1.7;
+    }
+    /* 页脚 */
+    footer {
+    background-color: #33FF33;
+      color: white;
+      text-align: center;
+      padding: 16px;
+      font-size: 20px;
+    }
+
+
+</style>
+</head>
+
+<body>
+<div id="apDiv1"><button onclick="c(-1)" class="syz"><</button></div>
+<div id="apDiv2"><button onclick="c(1)" class="xyz">></button></div>
+<div id="apDiv3"></div>
+<div class="nav">
+<div class="wz"><a href="index.html">首页</a></div>
+<div class="wz"><a href="文化.html">文化风采</a></div>
+<div class="wz"><a href="景点.html">旅游景点</a></div>
+<div class="wz"><a href="美食.html">美食分享</a></div>
+<div class="wz"><a href="攻略.html">出行攻略</a></div>
+<div class="wz"><a href="登录.html">登陆注册</a></div>
+</div>
+
+<img src="img/1.jpg" id="i" onclick="c(i)" class="lbt" />
+
+  <div class="container">
+    <h2 class="section-title">文化介绍</h2>
+    <div class="card-row">
+
+      <div class="card">
+        <img src="img/wh2.jpg" alt="凤城古韵" class="card-img">
+        <h3>凤城古韵</h3>
+        <div class="card-text">
+          清远别称凤城，拥有深厚岭南历史底蕴，自古便是山水名城，融合瑶族、壮族少数民族风情，人文源远流长。
+        </div>
+        <div class="tag-group">
+          <span class="tag">凤城古都</span>
+          <span class="tag">岭南文脉</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="img/wh4.jpg" alt="瑶壮风情" class="card-img">
+        <h3>瑶壮风情</h3>
+        <div class="card-text">
+          连南瑶寨、壮乡古村散落山水之间，多彩民族节庆、长鼓舞、山歌对唱，勾勒浓郁少数民族画卷。
+        </div>
+        <div class="tag-group">
+          <span class="tag">瑶寨文化</span>
+          <span class="tag">民族节庆</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="img/wh6.jpg" alt="山水灵韵" class="card-img">
+        <h3>山水灵韵</h3>
+        <div class="card-text">
+          峡谷、溶洞、温泉交织成清远独有的山水画卷，山水滋养民俗，造就“中国温泉之乡”美誉。
+        </div>
+        <div class="tag-group">
+          <span class="tag">喀斯特</span>
+          <span class="tag">温泉文化</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="brown-block">
+    <h2>北江风韵，魅力凤城</h2>
+    <p>北江穿城而过，流淌着清远千年人文故事。两岸古村落、码头遗迹见证岁月变迁。瑶壮歌舞、英石赏石文化、清远鸡美食文化代代传承。每逢节庆，篝火盛会、山歌巡游热闹非凡。英德溶洞、古龙峡谷、美林湖等风光，让山水与人文交融。古老民俗与现代休闲在这里相遇，书写属于凤城独有的浪漫篇章。</p>
+  </div>
+
+  <div class="container">
+    <h2 class="section-title">文化遗产</h2>
+    <div class="heritage-wrap">
+      <div class="img-grid">
+        <img src="img/wh1.jpg" class="grid-img">
+        <img src="img/wh3.jpg" class="grid-img">
+        <img src="img/wh5.jpg" class="grid-img">
+        <img src="img/wh7.jpg" class="grid-img">
+      </div>
+      <div class="text-area">
+        <h2>文脉传承</h2>
+        <h4>历史文化</h4>
+        <p>清远历史悠久，北江流域留存大量古驿道、古村落与摩崖石刻；英石为四大名石之一，赏石文化享誉全国。</p>
+        <h4>民族文化</h4>
+        <p>连南瑶族、连山壮族世代聚居，长鼓舞、耍歌堂列入非遗，保留大量传统服饰、祭祀习俗。</p>
+        <h4>民俗美食</h4>
+        <p>清远鸡、英德红茶、九龙豆腐等美食远近闻名；飘色、舞狮等民俗活动，延续岭南烟火气息。</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 梁煜炫｜保留所有权利
+  </footer>
+<script>
+a=["img/1.jpg","img/2.jpg","img/3.jpg","img/4.jpg","img/5.jpg","img/6.jpg","img/7.jpg"],n=0;
+function c(d){
+n=(n+d+a.length)%a.length;
+i.src=a[n]
+}
+ab=setInterval(function() {c(1);},2000)
+</script>
+
+</body>
+</html>

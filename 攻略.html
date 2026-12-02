@@ -1,0 +1,216 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>攻略</title>
+<style>
+*{
+margin:0;
+padding:0;
+}
+.nav{
+height:40px;
+background:#33FF33;
+display:flex;
+justify-content:space-around;
+}
+.wz{
+float:left;
+width:100px;
+line-height:40px;
+text-align:center;
+font-size:24px;
+}
+.wz:hover{
+background-color:#CC0000;
+transition:0.4s;
+}
+.wz a{
+color:#FFFFFF;
+text-decoration:none;
+}
+.lbt{
+	width:100%;
+	height:600px;
+}
+.syz{
+width:40px;
+height:600px;
+color:#FFFFFF;
+background-color:#999999;
+border:0;
+text-align:center;
+font-size:24px;
+opacity:0.4;
+}
+.syz:hover{
+opacity:1;
+}
+.xyz{
+width:40px;
+height:600px;
+color:#FFFFFF;
+background-color:#999999;
+border:0;
+text-align:center;
+font-size:24px;
+opacity:0.4;
+}
+.xyz:hover{
+opacity:1;
+}
+
+
+#apDiv1 {
+	position:absolute;
+	left:0;
+	top:40px;
+	width:29px;
+	height:394px;
+	z-index:1;
+}
+#apDiv2 {
+	position:absolute;
+	right:0;
+	top:40px;
+	width:35px;
+	height:396px;
+	z-index:2;
+}
+.container {
+        width: 82%;
+        margin: 40px auto;
+    }
+
+    .title {
+        text-align: center;
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
+
+    
+    .img-row {
+        display: flex;
+        gap: 25px;
+        margin-bottom: 35px;
+    }
+
+    .img-row img {
+        width: 33.33%;
+        height: 230px;
+        object-fit: cover;
+    }
+
+    .text-block p {
+        font-size: 14px;
+        line-height: 1.9;
+        margin-bottom: 18px;
+        text-indent: 2em;
+    }
+
+   
+    .notice-wrap {
+        display: flex;
+        gap: 30px;
+        margin-top: 40px;
+    }
+
+    .notice-text {
+        width: 55%;
+    }
+
+    .notice-text p {
+        font-size: 14px;
+        line-height: 1.9;
+        margin-bottom: 18px;
+        text-indent: 2em;
+    }
+
+    .notice-img {
+        width: 45%;
+        display: flex;
+        gap: 20px;
+    }
+
+    .notice-img img {
+        width: 50%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .footer {
+        background-color: #33FF33;
+        color: #fff;
+        text-align: center;
+        font-size: 20px;
+        padding: 18px 0;
+        margin-top: 50px;
+    }
+</style>
+</head>
+
+<body>
+<div id="apDiv1"><button onclick="c(-1)" class="syz"><</button></div>
+<div id="apDiv2"><button onclick="c(1)" class="xyz">></button></div>
+<div class="nav">
+<div class="wz"><a href="index.html">首页</a></div>
+<div class="wz"><a href="文化.html">文化风采</a></div>
+<div class="wz"><a href="景点.html">旅游景点</a></div>
+<div class="wz"><a href="美食.html">美食分享</a></div>
+<div class="wz"><a href="攻略.html">出行攻略</a></div>
+<div class="wz"><a href="登录.html">登陆注册</a></div>
+</div>
+<img src="img/1.jpg" id="i" onclick="c(i)" class="lbt" />
+<div class="container">
+        <h2 class="title">游玩景点攻略</h2>
+
+        <div class="img-row">
+            <img src="img/jd1.jpg" alt="英西峰林">
+            <img src="img/jd2.jpg" alt="古龙峡">
+            <img src="img/jd3.jpg" alt="美林湖">
+        </div>
+
+        <div class="text-block">
+            <p>清远是一座山水秀美的岭南城市，素有“中国漂流之乡”“中国温泉之乡”的称呼。这里既有喀斯特峰林、峡谷飞瀑，也有北江夜色、瑶寨风情，既能体验漂流的刺激，也能享受温泉与慢生活，是周边短途出游的热门选择。</p>
+
+            <p>推荐游览路线：第一天前往古龙峡体验玻璃观景与峡谷漂流，下午到英西峰林漫步田园、看日落；第二天逛北江两岸，乘船欣赏江景，再到美林湖温泉度假区放松休息。整条路线节奏适中，兼顾山水、玩乐与休闲。</p>
+
+            <p>最佳游览时间：春季（3-5 月）气候舒适，适合走峰林、逛古村；夏季（6-8 月）是漂流旺季，适合玩水避暑；秋季（9-11 月）天高气爽，拍照和徒步都很合适；冬季可以泡温泉，游客相对较少，体验更安静。</p>
+
+            <p>交通建议：清远市区距离广州较近，可乘坐高铁到清远站，再转公交或打车前往各景区。古龙峡、英西峰林距离市区有一定路程，多人同行建议自驾或包车，时间安排会更灵活。</p>
+        </div>
+
+      
+        <h2 class="title" style="margin-top:50px;">游玩注意事项</h2>
+
+        <div class="notice-wrap">
+            <div class="notice-text">
+                <p>出行前准备：出发前查看天气预报，漂流和登山项目受天气影响较大。夏季注意防晒，备好换洗衣物、拖鞋和防水袋；春秋早晚温差较大，可带一件薄外套；冬季泡温泉记得自带泳衣。</p>
+
+                <p>安全提醒：参与漂流时全程穿好救生衣，听从工作人员指引，不要在峡谷湿滑区域追逐打闹。在人多的景区注意保管手机和随身物品，夜间在北江边散步尽量结伴而行。如遇突发情况，可拨打景区服务电话或 110 求助。</p>
+
+                <p>文明旅游：爱护峰林、河道与古村环境，不随意丢弃垃圾，不在岩壁、古建上刻字。进入瑶寨等少数民族村寨时，尊重当地习俗，拍照前先征得村民同意，共同维护清远山水与村落的美好形象。</p>
+            </div>
+
+            <div class="notice-img">
+                <img src="img/jd4.jpg" alt="北江夜景">
+                <img src="img/wh1.jpg" alt="瑶寨风光">
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部 -->
+    <div class="footer">
+        © 2026 梁煜炫｜保留所有权利 
+    </div>
+
+<script>
+a=["img/1.jpg","img/2.jpg","img/3.jpg","img/4.jpg","img/5.jpg","img/6.jpg","img/7.jpg"],n=0;
+function c(d){
+n=(n+d+a.length)%a.length;
+i.src=a[n]
+}
+ab=setInterval(function() {c(1);},2000)
+</script>
+</body>
+</html>

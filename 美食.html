@@ -1,0 +1,242 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>美食</title>
+<style>
+*{
+margin:0;
+padding:0;
+}
+.nav{
+height:40px;
+background:#33FF33;
+display:flex;
+justify-content:space-around;
+}
+.wz{
+float:left;
+width:100px;
+line-height:40px;
+text-align:center;
+font-size:24px;
+}
+.wz:hover{
+background-color:#CC0000;
+transition:0.4s;
+}
+.wz a{
+color:#FFFFFF;
+text-decoration:none;
+}
+.lbt{
+	width:100%;
+	height:600px;
+}
+.syz{
+width:40px;
+height:600px;
+color:#FFFFFF;
+background-color:#999999;
+border:0;
+text-align:center;
+font-size:24px;
+opacity:0.4;
+}
+.syz:hover{
+opacity:1;
+}
+.xyz{
+width:40px;
+height:600px;
+color:#FFFFFF;
+background-color:#999999;
+border:0;
+text-align:center;
+font-size:24px;
+opacity:0.4;
+}
+.xyz:hover{
+opacity:1;
+}
+
+
+#apDiv1 {
+	position:absolute;
+	left:0;
+	top:40px;
+	width:29px;
+	height:394px;
+	z-index:1;
+}
+#apDiv2 {
+	position:absolute;
+	right:0;
+	top:40px;
+	width:35px;
+	height:396px;
+	z-index:2;
+}
+.container {
+        width: 82%;
+        margin: 40px auto;
+    }
+
+    .main-title {
+        text-align: center;
+        font-size: 26px;
+        margin-bottom: 35px;
+    }
+
+    .food-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 40px 0;
+    }
+
+    .food-card {
+        width: 31%;
+    }
+
+    .food-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        margin-bottom: 18px;
+    }
+
+    .food-card h3 {
+        font-size: 17px;
+        margin-bottom: 10px;
+    }
+
+    .food-card p {
+        font-size: 13px;
+        line-height: 1.8;
+        margin-bottom: 16px;
+    }
+
+    .view-btn {
+        background-color: #c49263;
+        color: #fff;
+        border: none;
+        border-radius: 20px;
+        padding: 7px 18px;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    .view-btn:hover {
+        background-color: #b58254;
+    }
+    .footer {
+       background-color: #33FF33;
+        color: #fff;
+        text-align: center;
+        font-size: 20px;
+        padding: 18px 0;
+        margin-top: 60px;
+    }
+</style>
+</head>
+
+<body>
+<div id="apDiv1"><button onclick="c(-1)" class="syz"><</button></div>
+<div id="apDiv2"><button onclick="c(1)" class="xyz">></button></div>
+
+<div class="nav">
+<div class="wz"><a href="index.html">首页</a></div>
+<div class="wz"><a href="文化.html">文化风采</a></div>
+<div class="wz"><a href="景点.html">旅游景点</a></div>
+<div class="wz"><a href="美食.html">美食分享</a></div>
+<div class="wz"><a href="攻略.html">出行攻略</a></div>
+<div class="wz"><a href="登录.html">登陆注册</a></div>
+</div>
+
+<img src="img/1.jpg" id="i" onclick="c(i)" class="lbt" />
+<div class="container">
+        <h2 class="main-title">清远美食</h2>
+
+        <div class="food-list">
+
+            <div class="food-card">
+                <img src="img/ms1.jpg" alt="清远白切鸡">
+                <h3>清远白切鸡</h3>
+                <p>清远鸡皮黄肉嫩，是当地最具代表性的名菜。白切做法保留原汁原味，鸡皮爽脆、鸡肉紧实，蘸上姜葱汁吃，鲜香味足，来清远几乎必点。</p>
+                <button class="view-btn">查看</button>
+            </div>
+
+            <div class="food-card">
+                <img src="img/ms2.jpg" alt="乌鬃鹅">
+                <h3>乌鬃鹅</h3>
+                <p>清远乌鬃鹅肉质细嫩，常见做法有焖鹅、烧鹅和卤鹅。鹅肉香而不柴，酱汁浓郁入味，是北江一带很受欢迎的传统硬菜。</p>
+                <button class="view-btn">查看</button>
+            </div>
+
+            <div class="food-card">
+                <img src="img/ms3.jpg" alt="北江河鲜">
+                <h3>北江河鲜</h3>
+                <p>北江鱼虾鲜甜，清蒸、蒜蓉蒸或豉汁蒸都很合适。江边大排档现捞现做，河虾、边鱼、黄骨鱼各有风味，吃的就是一个“鲜”字。</p>
+                <button class="view-btn">查看</button>
+            </div>
+
+            <div class="food-card">
+                <img src="img/ms4.jpg" alt="连州菜心">
+                <h3>连州菜心</h3>
+                <p>连州菜心清甜无渣，霜降后口感更好。清炒、蒜蓉炒或用来打火锅都很合适，脆嫩爽口，是清远山区很有代表性的时令蔬菜。</p>
+                <button class="view-btn">查看</button>
+            </div>
+
+            <div class="food-card">
+                <img src="img/ms5.jpg" alt="刀切糍">
+                <h3>刀切糍</h3>
+                <p>刀切糍是清远传统小吃，把糯米粉团切成小块，搭配鸡汤、腊味、香菇和青菜煮成汤糍。口感软糯，咸香暖胃，是很多本地人从小吃到大的味道。</p>
+                <button class="view-btn">查看</button>
+            </div>
+
+            <div class="food-card">
+                <img src="img/ms6.jpg" alt="洲心烧肉">
+                <h3>洲心烧肉</h3>
+                <p>洲心烧肉外皮酥脆，肥肉不腻、瘦肉入味。常配酸萝卜、生菜包着吃，也可以夹进粥粉里，是清远洲心一带很有名的烧味。</p>
+                <button class="view-btn">查看</button>
+            </div>
+
+            <div class="food-card">
+                <img src="img/ms7.jpg" alt="连州腊味">
+                <h3>连州腊味</h3>
+                <p>秋冬时节制作的连州腊味，包括腊肠、腊肉和腊鸭，经风干后香气浓郁。用来蒸饭、炒蒜薹或荷兰豆都很下饭，也是适合带走的手信。</p>
+                <button class="view-btn">查看</button>
+            </div>
+
+            <div class="food-card">
+                <img src="img/ms8.jpg" alt="阳山豆腐">
+                <h3>阳山豆腐</h3>
+                <p>阳山山区水质好，做出的豆腐嫩滑有豆香。酿豆腐、煎酿豆腐、豆腐煲都很常见，吸满汤汁后软嫩入味，是家常又有地方特色的一道菜。</p>
+                <button class="view-btn">查看</button>
+            </div>
+
+            <div class="food-card">
+                <img src="img/ms9.jpg" alt="英德红茶">
+                <h3>英德红茶</h3>
+                <p>英德是知名红茶产区，英红九号香气高、滋味浓，茶汤红亮。饭后泡一杯很解腻，也可以买茶叶作为伴手礼带回家。</p>
+                <button class="view-btn">查看</button>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 梁煜炫｜保留所有权利 
+    </div>
+
+<script>
+a=["img/1.jpg","img/2.jpg","img/3.jpg","img/4.jpg","img/5.jpg","img/6.jpg","img/7.jpg"],n=0;
+function c(d){
+n=(n+d+a.length)%a.length;
+i.src=a[n]
+}
+ab=setInterval(function() {c(1);},2000)
+</script>
+</body>
+</html>
